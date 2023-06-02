@@ -113,3 +113,6 @@ ENV/
 
 # KDevelop project files
 *.kdev4
+
+# VSCode files
+.vscode
